@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Why Structured Provenance Beats Raw Web Scraping for AI Evaluation Datasets | Techa AI</title>
+  <meta name="description" content="Engineering patterns for preventing temporal leakage, press-release duplication, and silent citation decay in AI benchmark and evaluation corpora." />
+  <link rel="canonical" href="https://presentofai.com/dataset" />
+  <style>
+    :root { --bg: #ffffff; --fg: #0b1730; --muted: #4b5563; --line: #e5e7eb; --accent: #0d74ce; --wash: #f8fafc; --code-bg: #f3f4f6; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f131a; --fg: #eceef2; --muted: #b0b7c3; --line: #232a36; --accent: #70b8ff; --wash: #161b24; --code-bg: #1a202c; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.65; }
+    article { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    .back { font-size: 13px; font-weight: 600; color: var(--accent); text-decoration: none; display: inline-block; margin-bottom: 18px; }
+    h1 { margin: 0 0 10px; font-size: 32px; line-height: 1.18; letter-spacing: -0.025em; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+    h2 { margin: 28px 0 10px; font-size: 21px; }
+    p, li { font-size: 16px; }
+    pre { background: var(--code-bg); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+    a { color: var(--accent); }
+    .box { background: var(--wash); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin: 24px 0; }
+  </style>
+</head>
+<body>
+  <article>
+    <a class="back" href="/">&larr; Back to Techa AI Notes</a>
+    <h1>Why Structured Provenance Beats Raw Web Scraping for AI Evaluation Datasets</h1>
+    <div class="meta">Published December 8, 2026 &middot; Companion essay to the <a href="https://presentofai.com/dataset">Present of AI Open Dataset</a></div>
+
+    <p>Raw web dumps distort AI benchmarks in ways model builders rarely detect until production metrics fail. When an evaluation suite pulls articles from generic RSS feeds or uncurated crawl snapshots, three silent defects corrupt results immediately: syndication inflation, temporal leakage, and dropped primary sources.</p>
+
+    <p>Fixing those failure modes requires treating timeline data like auditable relational ledger entries rather than bags of HTML strings.</p>
+
+    <h2>1. Press Syndication Creates Fake Signal Multipliers</h2>
+    <p>One mid-tier semiconductor announcement often spawns 18 identical rewrites across aggregators, regional syndication mirrors, and newsletter roundups. Naive crawlers ingest all 18 URLs as independent confirming evidence.</p>
+    <p>When downstream analysts or reasoning agents compute sector velocity from scraped counts, duplicate echoes masquerade as accelerating industry momentum. Splitting unique real-world milestones cleanly from derivative commentary stops count inflation at the storage layer before any model reads the data.</p>
+
+    <h2>2. Temporal Contamination Breaks Historical Forecasting Evals</h2>
+    <p>Ask a language model to evaluate a technology forecast anchored on a specific quarter. Raw HTML crawls mix original announcement dates together with "updated footer timestamps," comment edits, and hindsight articles written six months later.</p>
+    <p>By pinning every curated row explicitly to its verified milestone date (<code>event_date</code>) rather than scrape timestamp, evaluators test strict temporal cutoffs cleanly across the <a href="https://presentofai.com/archive">Present of AI Archive</a>.</p>
+
+    <pre><code>SELECT id, event_date, title, materiality, source_url
+  FROM timeline_event
+ WHERE event_date BETWEEN '2026-09-01' AND '2026-11-30'
+   AND materiality &gt;= 65
+ ORDER BY event_date DESC, materiality DESC;</code></pre>
+
+    <h2>3. Separating Verified Assets From Generated Placeholders</h2>
+    <p>Visual contamination mirrors textual drift. Keeping verified photographs separated from fallback graphic assets prevents multimodal pipelines from mistakenly scoring synthetic illustration overlays as authentic hardware photography.</p>
+
+    <h2>4. Querying Provenance Without Parsing Page Chrome</h2>
+    <p>Once structured rows maintain verified URLs, materiality thresholds, and clean non-promotional summaries, serving them across both human explorers and programmatic agents takes minimal overhead. Analysts can pull bulk open records directly from the <a href="https://presentofai.com/dataset">Present of AI Open Dataset</a> or wire live filtered queries cleanly using our <a href="https://presentofai.com/developers/mcp">Model Context Protocol server documentation</a>.</p>
+
+    <div class="box">
+      <strong>Explore further:</strong> Browse daily curated analyses and cross-platform dispatches on the <a href="https://presentofai.com/blog">Present of AI Blog</a>, or inspect live structured snapshots via <a href="https://presentofai.com/feed.json">feed.json</a>.
+    </div>
+  </article>
+</body>
+</html>
