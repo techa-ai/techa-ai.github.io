@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Post-Quantum Cryptography Migration in AI Infrastructure | Techa AI</title>
+  <meta name="description" content="Why major technology firms backed post-quantum cryptography timelines and which AI weights, API gateways, and signing keys need upgrading first." />
+  <link rel="canonical" href="https://presentofai.com/e/50505" />
+  <style>
+    :root { --bg: #ffffff; --fg: #0b1730; --muted: #4b5563; --line: #e5e7eb; --accent: #0d74ce; --wash: #f8fafc; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f131a; --fg: #eceef2; --muted: #b0b7c3; --line: #232a36; --accent: #70b8ff; --wash: #161b24; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.65; }
+    article { max-width: 740px; margin: 0 auto; padding: 48px 20px 72px; }
+    .back { font-size: 13px; font-weight: 600; color: var(--accent); text-decoration: none; display: inline-block; margin-bottom: 18px; }
+    h1 { margin: 0 0 10px; font-size: 32px; line-height: 1.18; letter-spacing: -0.025em; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+    h2 { margin: 28px 0 10px; font-size: 21px; }
+    p, li { font-size: 16px; }
+    a { color: var(--accent); }
+    .box { background: var(--wash); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin: 24px 0; }
+  </style>
+</head>
+<body>
+  <article>
+    <a class="back" href="/">&larr; Back to Techa AI Notes</a>
+    <h1>Post-Quantum Cryptography Migration in AI Infrastructure: What Moves First</h1>
+    <div class="meta">Published December 8, 2026 &middot; Event record at <a href="https://presentofai.com/e/50505">Present of AI</a></div>
+
+    <p>Nine major technology companies jointly endorsed accelerated timelines for migrating internet infrastructure toward NIST-standardized post-quantum algorithms like ML-KEM and ML-DSA, with broad commercial support targeted across 2027.</p>
+
+    <p>Most teams hear quantum risk and immediately think only about public browser HTTPS handshakes. For organizations running multi-cloud AI clusters, cryptographic exposure runs deeper across three quieter layers:</p>
+
+    <ul>
+      <li><strong>Long-lived proprietary training corpora:</strong> Encrypted object-storage backups containing sensitive customer records remain exposed to harvest-now, decrypt-later interception if key encapsulation relies purely on classical RSA or ECDH.</li>
+      <li><strong>Model weight provenance and signing:</strong> Supply-chain attestations proving an inference node loaded verified weights require quantum-resistant signatures where devices stay deployed offline for years.</li>
+      <li><strong>Cross-datacenter gradient links:</strong> High-bandwidth cluster interconnects replicating parameter shards across regional fiber routes carry massive intellectual property value.</li>
+    </ul>
+
+    <h2>Concrete Starting Order</h2>
+    <p>Begin with external ingress terminators supporting hybrid X25519 plus ML-KEM-768 key exchange, audit hardware security module firmware support before renewals hit, and document cryptographic agility milestones across service meshes.</p>
+
+    <div class="box">
+      <strong>Source &amp; further coverage:</strong> See the primary source record on <a href="https://presentofai.com/e/50505">Present of AI</a>, explore our <a href="https://presentofai.com/blog">Publishing Hub</a>, or download historical security milestones from the <a href="https://presentofai.com/dataset">Present of AI Open Dataset</a>.
+    </div>
+  </article>
+</body>
+</html>

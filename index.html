@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Techa AI Engineering Notes &amp; Research Mirror</title>
+  <meta name="description" content="Field notes on production AI governance, compute economics, post-quantum readiness, and open datasets published alongside Present of AI." />
+  <link rel="canonical" href="https://techa-ai.github.io/" />
+  <style>
+    :root { --bg: #ffffff; --fg: #0b1730; --muted: #4b5563; --line: #e5e7eb; --accent: #0d74ce; --wash: #f8fafc; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f131a; --fg: #eceef2; --muted: #9ca3af; --line: #232a36; --accent: #70b8ff; --wash: #161b24; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { padding-bottom: 24px; border-bottom: 1px solid var(--line); margin-bottom: 32px; }
+    .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+    h1 { margin: 0 0 10px; font-size: 34px; line-height: 1.15; letter-spacing: -0.025em; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .cards { display: grid; gap: 18px; }
+    .card { border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; background: var(--wash); }
+    .card time { font-size: 12px; font-weight: 600; color: var(--muted); }
+    .card h2 { margin: 6px 0 8px; font-size: 20px; line-height: 1.3; }
+    .card h2 a { color: var(--fg); }
+    .card h2 a:hover { color: var(--accent); }
+    .links { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">Techa AI · Open Technical Notes</p>
+      <h1>AI Infrastructure &amp; Governance Research Notes</h1>
+      <p>Engineering field dispatches published alongside <a href="https://presentofai.com/">Present of AI</a>, our live AI news, governance, and open dataset index.</p>
+    </header>
+
+    <main class="cards">
+      <article class="card">
+        <time datetime="2026-12-08">December 8, 2026</time>
+        <h2><a href="/posts/ai-maturity-90-day-field-notes.html">90-Day AI Governance Field Notes: Mapping SEI, MITRE ATLAS, and OWASP LLM Top 10</a></h2>
+        <p>How enterprise security teams convert abstract risk frameworks into CI gates, tool permissions, and rollback switches without freezing product velocity.</p>
+      </article>
+
+      <article class="card">
+        <time datetime="2026-12-08">December 8, 2026</time>
+        <h2><a href="/posts/post-quantum-migration-ai-infrastructure.html">Post-Quantum Cryptography Migration in AI Infrastructure: What Moves First</a></h2>
+        <p>Why long-lived training weights, federated checkpoints, and TLS certificate chains require concrete migration plans ahead of 2027 compliance deadlines.</p>
+      </article>
+    </main>
+
+    <footer class="links">
+      <a href="https://presentofai.com/blog">Present of AI Blog</a>
+      <a href="https://presentofai.com/governance">AI Governance Guides</a>
+      <a href="https://presentofai.com/dataset">Open AI Dataset</a>
+      <a href="https://presentofai.com/developers/mcp">MCP Server Docs</a>
+    </footer>
+  </div>
+</body>
+</html>

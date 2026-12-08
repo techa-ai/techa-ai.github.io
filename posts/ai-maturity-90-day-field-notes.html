@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>90-Day AI Governance Field Notes: SEI, MITRE ATLAS, and OWASP | Techa AI</title>
+  <meta name="description" content="Field guide on unifying SEI AI maturity practices, MITRE ATLAS threats, and OWASP LLM controls over a concrete 90-day engineering schedule." />
+  <link rel="canonical" href="https://presentofai.com/blog/ai-maturity-model" />
+  <style>
+    :root { --bg: #ffffff; --fg: #0b1730; --muted: #4b5563; --line: #e5e7eb; --accent: #0d74ce; --wash: #f8fafc; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f131a; --fg: #eceef2; --muted: #b0b7c3; --line: #232a36; --accent: #70b8ff; --wash: #161b24; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.65; }
+    article { max-width: 740px; margin: 0 auto; padding: 48px 20px 72px; }
+    .back { font-size: 13px; font-weight: 600; color: var(--accent); text-decoration: none; display: inline-block; margin-bottom: 18px; }
+    h1 { margin: 0 0 10px; font-size: 32px; line-height: 1.18; letter-spacing: -0.025em; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+    h2 { margin: 28px 0 10px; font-size: 21px; }
+    p, li { font-size: 16px; }
+    a { color: var(--accent); }
+    .box { background: var(--wash); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin: 24px 0; }
+  </style>
+</head>
+<body>
+  <article>
+    <a class="back" href="/">&larr; Back to Techa AI Notes</a>
+    <h1>90-Day AI Governance Field Notes: Mapping SEI, MITRE ATLAS, and OWASP</h1>
+    <div class="meta">Published December 8, 2026 &middot; Canonical guide at <a href="https://presentofai.com/blog/ai-maturity-model">Present of AI</a></div>
+
+    <p>Most software organizations get asked to satisfy three separate AI security references in parallel: organizational process maturity from SEI, adversarial threat models from MITRE ATLAS, and concrete application checks from OWASP Top 10 for LLM applications.</p>
+
+    <p>Running three separate spreadsheets burns engineering cycles fast. Instead, map all three into one shared execution sequence anchored around concrete CI checks and runtime permissions.</p>
+
+    <h2>Week 1 to Week 4: Model and Tool Inventory</h2>
+    <p>You cannot audit prompts or tool scopes without knowing where API calls leave your VPC. Start by indexing every third-party model endpoint, local open-weight runtime, vector store, and external webhook your agents touch.</p>
+    <p>Pair technical discovery with a clear written boundary like the <a href="https://presentofai.com/blog/ai-acceptable-use-policy">8-section AI acceptable use policy template</a> so contractors and product squads share identical red lines on customer data.</p>
+
+    <h2>Week 5 to Week 8: Adversarial Mapping Against Real Workflows</h2>
+    <p>Take each high-impact agent path and stress-test two concrete failure modes:</p>
+    <ul>
+      <li>Indirect prompt injection hidden inside customer emails, support tickets, or web documents before retrieval ranking runs.</li>
+      <li>Privilege escalation when an agent invokes shell helpers or SQL connectors beyond strict read-only scopes.</li>
+    </ul>
+
+    <h2>Week 9 to Week 12: Continuous Evals and Kill Switches</h2>
+    <p>Replace manual quarterly questionnaires with automated test suites that fail CI builds whenever output redaction drops or new model snapshots shift refusal rates. Cross-reference formal risk ownership against our <a href="https://presentofai.com/blog/nist-ai-risk-management-framework">90-day NIST AI RMF execution plan</a>.</p>
+
+    <div class="box">
+      <strong>Read the complete playbook:</strong> Full step-by-step checklists live in the canonical article <a href="https://presentofai.com/blog/ai-maturity-model">Map SEI, MITRE and OWASP Into a 90 Day AI Maturity Model Roadmap</a> and on the <a href="https://presentofai.com/blog">Present of AI Blog</a>.
+    </div>
+  </article>
+</body>
+</html>
